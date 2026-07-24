@@ -1,0 +1,21 @@
+.main {
+  background-color: #eef4f7;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  color: #334155;
+  font-size: 32px;
+  text-align: center;
+}
+
+.main1 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
